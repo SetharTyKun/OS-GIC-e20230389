@@ -1,0 +1,6 @@
+$ gcc -Wall -Wextra -pthread two_workers.c
+worker 4 finished
+worker 9 finished
+A result=8 B result=36
+main finishing
+exit=0
