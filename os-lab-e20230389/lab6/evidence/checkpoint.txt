@@ -1,0 +1,2 @@
+drwxrwx--- 770 checkpoint-pencil
+-rw-rw---- 660 checkpoint-pencil/data.txt
