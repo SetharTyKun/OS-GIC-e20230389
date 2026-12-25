@@ -1,0 +1,4 @@
+drwx------ 700 gic-vuon-sethar-tykun:gic-vuon-sethar-tykun private
+-rw------- 600 gic-vuon-sethar-tykun:gic-vuon-sethar-tykun private/record.txt
+drwx--x--x 711 gic-vuon-sethar-tykun:gic-vuon-sethar-tykun shared
+-rw-r--r-- 644 gic-vuon-sethar-tykun:gic-vuon-sethar-tykun shared/notice.txt
