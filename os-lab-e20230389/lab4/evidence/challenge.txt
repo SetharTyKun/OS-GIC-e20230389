@@ -1,0 +1,8 @@
+status,count
+pass,5
+paid,4
+pass,2
+paid,7
+paid-late,72
+paid,5
+cat: data/not-present.csv: No such file or directory
